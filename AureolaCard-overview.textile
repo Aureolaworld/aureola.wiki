@@ -1,0 +1,14 @@
+AureolaCard MasterCard supports transactions with popular fiduciary currencies, thus there are no specific limitations on the part of acquirers or payment gateways. The card is connected with the cash balance in Aureola system, enabling the card holder to receive up-to-date information about his balance from Aureola mobile app or his personal account in the system. Aureola platform converts AUR coins into the fiduciary currency of withdrawal in online mode and enables the users both to pay at points of sale and withdraw cash from ATMs. Both plastic and virtual cards are available to Russian citizens from Aureola mobile app or at user’s personal account.
+
+AureolaCard is not only the first free service cryptocard, but is also the one which accrues interest on the cash balance with the use of AUR coins forging mechanism realized on Aureola platform. In the future, the platform plans to support basic cryptocurrencies, such as BTC, BCH and ETH, as part of its card product and AureolaWallet.
+
+Advantages of AureolaCard:
+
+·        Free-of-charge card issue
+·        Interest on cash balance
+·        No additional charges for transactions
+·        Online and offline transactions anywhere in the world and in any fiduciary currency
+·        Free service
+·        No dormancy fee
+·        No exchange fee additionally to the interchange fee
+·        Convenient mobile app

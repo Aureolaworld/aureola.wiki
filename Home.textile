@@ -1,0 +1,65 @@
+Project summary.
+
+General information and primary analytics and preparations. 
+ 
+Analytics of similar services. Research into PoS-based blockchain platforms.
+ 
+The research and analysis addressed the following PoS platforms: DASH, Nxt, Blackcoin, Cardano, QTUM. The following criteria were used: 
+1) active development and support from developers and community;
+2) next year ROADMAP;
+3) up-to-date, user-friendly and applicable documentation;
+4) using a common programming language.
+ 
+Further to the research, QTUM platform was selected as a PoS-based platform for the following reasons:
+1) Fully compatible with EVM (Ethereum Virtual Machine) enabling to speed up the development owing to the consistent Ethereum environment. Also, we will receive backward compatibility with Ethereum enabling us to approach the cryptocurrency exchanges and migrate smart contracts from Ethereum to QTUM and vice versa.
+2) Modified PoS algorithm adding up the effect of lottery.
+3) The use of UTXO algorithm speeds up the process of verification of transactions.
+4) QTUM developers combined the proved advantageous functionalities of Bitcoin and Ethereum in their platform in such a way that Bitcoin and Ethereum updates can be used to improve QTUM.
+ 
+Research into QTUM platform and its customization to business processes
+ 
+Task 1. To incapsulate lower-level entities, improve user friendliness, conceal the use of a third-party platform, wallets and accounts from the user. To release the user from the need to pay charges on his own.
+ 
+Solution. It was decided to create the master account to keep QTUM tokens to pay charges. User logs into the system, makes a purchase and transfers internal tokens, and the charge is paid to QTUM platform from the master account. This approach helps conceal unnecessary information from the users and reduce to zero the need to interact with the entities which are unnecessary for these business processes from the user standpoint.
+ 
+Task 2. Forging option.
+ 
+Solution. For forging task solution purposes, a similar approach was selected. Specifically, to launch a forging nod at a separate server for each willing user. Having control over the nods and accounts, the platform can at any time pay the fees and deduct all applicable charges.
+ 
+Task 3. To implement an economic referral scheme (mitigating charge costs).
+ 
+Solution. For cost-cutting purposes, it was decided to implement the entire business logics of the referral scheme at the side of the main server, while the smart contract will be used only to keep the final result of referral logics operations in the form of hash records. Thus, the cost-effectiveness of QTUM platform charges is reached.
+ 
+ 
+Integration with QTUM platform, issuing the platform’s internal currency
+ 
+Local QTUM blockchain was launched and internal cryptocurrency was issued for testing. All of the manipulations with the currency are also carried out in the testing environment. Before the stage of acceptance tests, the cryptocurrency will be issued in the production environment and all of the software infrastructure will be switched to “combat mode”. A programming interface was specifically developed to integrate with QTUM platform.
+ 
+Choice of technological stack
+ 
+Python and JavaScript were chosen as the key programming languages, along with Django as the key backend framework, RESTful architecture, and Vue.js as the key frontend framework. The database was implemented on the basis of freely distributable PostgreSQL.
+ 
+The following was selected for integration with QTUM blockchain:
+• smart contract was developed in Solidity language
+• integration with blockchain through web3 protocol.
+ 
+RabbitMQ was chosen to implement the asynchronous model as per the criteria of database software operational stability. We were also considering the use of Redis solution.
+ 
+Determination of higher-level system functionalities and components
+ 
+• Registration of users in QTUM blockchain
+• Issuance of wallets to keep and transact with cryptocurrency
+• Issuance of wallets to operate with fiduciary currencies
+• Issuance of plastic bank cards
+• Synchronization of bank card transactions and blockchain operations with cryptocurrency
+• Purchase, sale and transfer of cryptocurrency by AUREOLA users
+• Referral scheme
+• Forging
+• System monitoring, antirfraud, automatic and manual controls
+• System administration (managing users, accounts, currencies, antifraud settings ets.)
+• Integration and information exchange with the plastic card issuing bank
+• Integration and information exchange with the acquirer bank and IPSP providing payment methods for fiduciary and electronic currencies
+• Integration and information exchange with the e-wallet issuing bank
+• User front-end (website, personal account)
+• User mobile apps (iOS, Android)
+• Administrator interface

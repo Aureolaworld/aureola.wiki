@@ -12,8 +12,7 @@ Advantages of AureolaCard:
 ·        No exchange fee additionally to the interchange fee
 ·        Convenient mobile app
 
-|            AureolaCard fees          | 
-| -------------------------------------|	
-| Card issuance	|    20 $ *            |
-| Delivery      |    2-15 days         |
-| Transfer out  |    3 %               |
+| AureolaCard fees|                    |
+| Card issuance	  |   20 $ *           |
+| Delivery        |    2-15 days       |
+| Transfer out    |    3 %             |

@@ -4,7 +4,6 @@ AureolaCard is not only the first free service cryptocard, but is also the one w
 
 Advantages of AureolaCard:
 
-·        Free-of-charge card issue
 ·        Interest on cash balance
 ·        No additional charges for transactions
 ·        Online and offline transactions anywhere in the world and in any fiduciary currency
@@ -12,3 +11,9 @@ Advantages of AureolaCard:
 ·        No dormancy fee
 ·        No exchange fee additionally to the interchange fee
 ·        Convenient mobile app
+
+|            AureolaCard fees          | 
+| -------------------------------------|	
+| Card issuance	|    20 $ *            |
+| Delivery      |    2-15 days         |
+| Transfer out  |    3 %               |

@@ -16,3 +16,16 @@ Advantages of AureolaCard:
 | Card issuance	  |   20 $ *           |
 | Delivery        |    2-15 days       |
 | Transfer out    |    3 %             |
+
+* Card issuance fee is not charged, if AUR balance is 5 000 $
+
+| Limits          |                    |
+| Per transaction |   1 000 $          |
+| Per day         |   1 000 $          |
+| Per month       |   5 000 $*         |
+
+* 30% of the monthly turnover maximum
+
+Referral program.
+Each card user has the opportunity to generate a promotional code and receive $ 9 for each card ordered through it.
+Each new card user with a promo code has an opportunity to get a 10% discount on the card issuance ($ 18 instead of $ 20).
